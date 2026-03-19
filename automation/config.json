@@ -1,0 +1,23 @@
+{
+  "watchlist": [
+    "SPY",
+    "QQQ",
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "TSLA",
+    "BTC-USD",
+    "ETH-USD"
+  ],
+  "alert_rules": {
+    "rsi_oversold": 30,
+    "rsi_overbought": 70,
+    "price_change_threshold": 5.0,
+    "volume_spike_multiplier": 2.0
+  },
+  "notifications": {
+    "enabled": false,
+    "webhook_url": "",
+    "email": ""
+  }
+}
